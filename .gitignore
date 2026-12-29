@@ -1,0 +1,12 @@
+.memory/
+.venv/
+__pycache__/
+*.py[cod]
+*.key
+*.db*
+*.sqlite*
+*.fernet
+.env*
+team.json
+mcp-local.json
+instance.txt
